@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi 👋 I'm Likhitha
 
-<!--
-**Kasipanthula-likhitha/Kasipanthula-likhitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student passionate about programming and problem solving.
 
-Here are some ideas to get you started:
+Skills:
+• Python
+• Java
+• C
+• Data Structures and Algorithms
+• HTML, CSS, JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+• Drowsy Guard – Driver safety monitoring system
+• Beacon Bot – Automation based assistant bot
+• Smart Library System – Java + MySQL library manager
+
+Currently learning:
+• Data Structures and Algorithms and Problem solving on coding platforms
+• learning Datascience with artificial Intelligence
